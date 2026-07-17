@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Digvijay Galande
-**An Electronics and Communication Engineering Student & Aspiring Developer from India**
+**An Electronics and Communication Engineering Student at NIT Jamshedpur & Aspiring Developer from India**
 
 I am passionate about building practical, user-focused applications and constantly expanding my technical skill set. I enjoy tackling complex problems and am always eager to team up for exciting coding challenges!
 
